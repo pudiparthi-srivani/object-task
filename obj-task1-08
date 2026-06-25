@@ -1,0 +1,26 @@
+let movie = {
+  title: "naruto",
+  hero: "uzimaki naruto",
+  director: "Hayato Date",
+  year: 2002
+};
+
+console.log(movie);
+
+let product = {
+  name: "mobile",
+  brand: "samsung",
+  price: 75000,
+  stock: 50
+};
+
+console.log(product);
+
+let user = {
+  name: "Srivani",
+  age: 22,
+  email: "srivani@gmail.com",
+  city: "ongole"
+};
+
+console.log(user);

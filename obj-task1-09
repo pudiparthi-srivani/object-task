@@ -1,0 +1,7 @@
+let user2 = {
+  name: "Aliya",
+  sayHello() {
+    console.log("Hello " + this.name);
+  },
+};
+user2.sayHello();

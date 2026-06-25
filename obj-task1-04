@@ -1,0 +1,10 @@
+let student = {
+  name: "Mahesh",
+  age: 30,
+};
+
+let copy = Object.assign({}, student);
+
+ copy.city="hyderabad"
+
+ console.log(copy);

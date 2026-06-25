@@ -1,0 +1,15 @@
+let man = {
+  name: "Murari",
+  age: 25,
+  phone: 9876543210,
+  height: 170,
+  city: "Hyd",
+  pincode: 123456,
+  country: "India",
+  address: {
+    city: "Hyd",
+    pincode: 123456,
+    country: "India",
+  },
+};
+console.log(man?.phoneno);

@@ -1,0 +1,30 @@
+let company = {
+  companyName: "paithacs",
+
+  departments: {
+    hr: {
+      name: "HR",
+      description: "Handles employee management",
+      id: 101
+    },
+
+    it: {     
+      name: "IT",
+      description: "Handles software development",
+      id: 102
+    },
+
+    devops: {    
+      name: "devops",
+      description: "Handles pipelines",
+      id: 103
+    }
+  }
+};
+for (let key in company.departments) {
+  console.log("Department Name:", company.departments[key].name);
+  console.log("Description:", company.departments[key].description);
+  console.log("Department ID:", company.departments[key].id);
+}
+console.log(company.departments.hr?.name);     
+console.log(company.departments.sales?.name);

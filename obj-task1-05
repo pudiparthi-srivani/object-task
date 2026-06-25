@@ -1,0 +1,22 @@
+
+let marks = [85, 90, 78, 95, 88];
+
+console.log("Marks:");
+console.log(marks);
+
+let user = {
+  name: "Srivani",
+  age: 23,
+  city: "Hyderabad"
+};
+
+console.log("User Profile:");
+console.log(user);
+
+let shoppingCart = [
+  "Laptop",
+  "Mouse",
+  "Keyboard"
+];
+console.log("shoppingCart:");
+console.log(shoppingCart);

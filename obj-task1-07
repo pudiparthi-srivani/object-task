@@ -1,0 +1,11 @@
+let book ={
+    author:"srivani",
+    prize: 250,
+    rating:7.5,
+    describe() {
+    console.log("Book by an author named as " + this.author);
+  },
+}
+// book.rating=8.0;
+// console.log(book);
+book.describe();
